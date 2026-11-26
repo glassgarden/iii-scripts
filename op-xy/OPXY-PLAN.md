@@ -3,16 +3,18 @@
 The goal is hands-on control of the teenage engineering OP-XY from the Open Grid, without paging through the
 OP-XY's screens. It's inspired by Dan Chippendale's OP-XY setup on a Novation Launch Control XL 3 (his
 mapping itself isn't documented, so this layout is our own). The script is
-[`opxy.lua`](opxy.lua).
+[`opxy.lua`](opxy.lua); the user manual is [Readme.md](Readme.md).
 
 ## 1. Status
 
 | Item                                  | State                                                                 |
 | ------------------------------------- | --------------------------------------------------------------------- |
 | v1 script (6 pages, fine, glide)      | written; checked in a Lua 5.4 simulator with a stubbed iii API        |
+| controls on row 1, delayed pset save  | done, like isokey; checked in the simulator                           |
+| manual ([Readme.md](Readme.md))       | written, with pictures from `opxy-layout.py`                          |
 | on a grid (diii virtual grid / keys)  | **untested**                                                          |
 | with an OP-XY                         | **untested**                                                          |
-| README entry                          | not yet; add after it works on hardware                               |
+| README entry                          | listed as untested; update the status after hardware testing          |
 
 ## 2. References
 
@@ -58,27 +60,27 @@ this mapping.
 
 ## 4. Layout (v1)
 
-Row 8 on every page: 1–6 pages (mix, send, synth, env, mod, global), 8 fine (hold), 9 glide (off / 0.25 / 1 /
+Row 1 on every page: 1–6 pages (mix, send, synth, env, mod, global), 8 fine (hold), 9 glide (off / 0.25 / 1 /
 4 s), 10 follow (selects the track on the OP-XY too, CC102), 11 scene at next bar vs immediately, 12/13
 previous/next scene, 15 stop, 16 play.
 
-| Page   | Rows 1–6 (horizontal faders unless noted)                                                         | Row 7          |
+| Page   | Rows 2–7 (horizontal faders unless noted)                                                         | Row 8          |
 | ------ | ------------------------------------------------------------------------------------------------- | -------------- |
 | mix    | vertical volume faders, one column per track 1–16                                                 | mute           |
-| send   | vertical FX I (cols 1–8) / FX II (cols 9–16) faders for tracks 1–8, rows 1–7                       | (part of fader) |
+| send   | vertical FX I (cols 1–8) / FX II (cols 9–16) faders for tracks 1–8, rows 2–8                       | (part of fader) |
 | synth  | knobs 1–4, cutoff, resonance                                                                      | track select   |
 | env    | amp ADSR (left) / filter ADSR (right); env amount / key tracking; engine volume / portamento      | track select   |
 | mod    | LFO 1–4, pan, tape / external send                                                                | track select   |
-| global | tempo, groove, EQ low / mid / high                                                                | scenes 17–32 (row 6: 1–16) |
+| global | tempo, groove, EQ low / mid / high (rows 2–6)                                                     | scenes 17–32 (row 7: 1–16) |
 
 The two middle keys of bipolar faders (pan, groove, EQ) both give the center value, so it can be hit exactly.
 
 ## 5. Test plan
 
 1. **diii only:** run the script, open the grid and midi drawers. Pressing faders sends the CC from §2 on
-   the expected channel; mix row 7 alternates CC9 127/0; glide sends a series of CCs instead of one.
+   the expected channel; mix row 8 alternates CC9 127/0; glide sends a series of CCs instead of one.
 2. **OP-XY connected:** after enabling "other" in (§3), a mix column moves that track's volume; synth row
-   5 sweeps track 1's cutoff; key 16 on row 8 starts playback; global rows 6–7 change scenes.
+   6 sweeps track 1's cutoff; key 16 on row 1 starts playback; global rows 7–8 change scenes.
 3. **Feedback:** turn an OP-XY knob and see whether the grid fader follows. If it does, the OP-XY sends its CCs out
    and the grid stays in step; record which parameters do.
 4. **Power:** check the grid runs reliably from the OP-XY's USB port, with keypads attached.
@@ -98,7 +100,7 @@ Note anything that fails or feels wrong per page; layout changes are cheap.
 
 In rough priority order; pick after hardware testing.
 
-1. **Hardware pass:** run §5, fix whatever is off, then add the script to the README's script list.
+1. **Hardware pass:** run §5, fix whatever is off, then update the status in the manual and the README.
 2. **Momentary mutes and solo:** hold a mute key to cut a track and release to bring it back; a solo
    modifier that mutes the other tracks.
 3. **Snapshots and morph:** save the whole mix or a track's sound into a key (pset), recall it, or glide
@@ -112,3 +114,7 @@ In rough priority order; pick after hardware testing.
 8. **Finer mixer:** 8 tracks at 2 columns each, with pan or sends in the second column.
 9. **Full-height pages:** move page selection to a hidden layer so pages get all 8 rows.
 10. **Resend all:** push every known value to the OP-XY (after loading a project, or with no feedback).
+11. **Portamento as a toggle:** midi.guide lists CC29 as 0 off / 1–127 on; if the hardware agrees,
+    a single on/off key fits better than the 8-key fader on the env page.
+12. **Play/stop on one key:** key 16 toggles, freeing key 15 (e.g. for a hold-to-confirm project
+    change, CC86).

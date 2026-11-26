@@ -12,7 +12,7 @@ To start one at power-up, type `first("name.lua")` in the REPL.
 | Script                | What it does                                                                                                                              | Status                    |
 | --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ------------------------- |
 | [isokey](isokey/)     | isomorphic MIDI keyboard: chromatic or in key, 16 scales, diatonic chords, sustain, humanize, pitch bend ([manual](isokey/Readme.md))     | tested with an M-Vave FM1 |
-| [op-xy](op-xy/)       | hands-on control of the teenage engineering OP-XY over MIDI CCs: mixer, sends, synth, envelopes, LFO, scenes ([plan](op-xy/OPXY-PLAN.md)) | untested on hardware      |
+| [op-xy](op-xy/)       | hands-on control of the teenage engineering OP-XY over MIDI CCs: mixer, sends, synth, envelopes, LFO, scenes ([manual](op-xy/Readme.md)) | untested on hardware      |
 | [og_bench](og_bench/) | Lua speed and memory benchmark for parterre development; results go in parterre's `docs/BENCHMARKS.md`                                    | in use                    |
 
 ## Scripts by other people
