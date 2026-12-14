@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="900" height="420" rx="14" fill="#141414"/>
+<text x="20" y="28" fill="#f0f0f0" font-size="18" font-weight="bold">TNR-iii · hooking it up</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#ffe2a0"/></marker></defs>
+<rect x="40" y="150" width="220" height="120" rx="10" fill="#3a3326" stroke="#ffe2a0"/>
+<text x="150.0" y="176" fill="#f0f0f0" font-size="15" font-weight="bold" text-anchor="middle">grid running TNR-iii</text>
+<text x="150.0" y="198" fill="#e0e0e0" font-size="12" text-anchor="middle">8 layers → MIDI channels 1–8</text>
+<text x="150.0" y="215" fill="#e0e0e0" font-size="12" text-anchor="middle">clock out, or follows</text>
+<text x="150.0" y="232" fill="#e0e0e0" font-size="12" text-anchor="middle">incoming MIDI clock</text>
+<rect x="560" y="60" width="300" height="80" rx="10" fill="#262626" stroke="#555"/>
+<text x="710.0" y="86" fill="#f0f0f0" font-size="15" font-weight="bold" text-anchor="middle">computer / DAW</text>
+<text x="710.0" y="108" fill="#e0e0e0" font-size="12" text-anchor="middle">class-compliant USB MIDI device</text>
+<rect x="560" y="170" width="300" height="80" rx="10" fill="#262626" stroke="#555"/>
+<text x="710.0" y="196" fill="#f0f0f0" font-size="15" font-weight="bold" text-anchor="middle">norns</text>
+<text x="710.0" y="218" fill="#e0e0e0" font-size="12" text-anchor="middle">a script that plays incoming MIDI</text>
+<text x="710.0" y="235" fill="#e0e0e0" font-size="12" text-anchor="middle">through a voice or engine</text>
+<rect x="560" y="280" width="300" height="100" rx="10" fill="#262626" stroke="#555"/>
+<text x="710.0" y="306" fill="#f0f0f0" font-size="15" font-weight="bold" text-anchor="middle">hardware synths</text>
+<text x="710.0" y="328" fill="#e0e0e0" font-size="12" text-anchor="middle">TRS MIDI jack (parterre on the Open Grid)</text>
+<text x="710.0" y="345" fill="#e0e0e0" font-size="12" text-anchor="middle">or USB → a USB MIDI host box → DIN</text>
+<line x1="260" y1="180" x2="556" y2="100" stroke="#ffe2a0" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="408.0" y="132.0" transform="rotate(-15.1 408.0 140.0)" fill="#e0e0e0" font-size="12" text-anchor="middle">USB: notes + clock</text>
+<line x1="260" y1="210" x2="556" y2="210" stroke="#ffe2a0" stroke-width="2" marker-end="url(#a)"/>
+<text x="408.0" y="202.0" transform="rotate(0.0 408.0 210.0)" fill="#e0e0e0" font-size="12" text-anchor="middle">USB</text>
+<line x1="260" y1="245" x2="556" y2="330" stroke="#ffe2a0" stroke-width="2" marker-end="url(#a)"/>
+<text x="408.0" y="279.5" transform="rotate(16.0 408.0 287.5)" fill="#e0e0e0" font-size="12" text-anchor="middle">TRS or USB host</text>
+<text x="40" y="396" fill="#e0e0e0" font-size="13">Set each synth to the channel of the layer that should play it (settings page, row 2).</text>
+</svg>

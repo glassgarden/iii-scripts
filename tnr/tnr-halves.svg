@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="760" viewBox="0 0 720 760" font-family="Helvetica, Arial, sans-serif">
+<rect width="720" height="760" rx="14" fill="#141414"/>
+<text x="20" y="28" fill="#f0f0f0" font-size="18" font-weight="bold">TNR-iii · 14 pitch rows, 7 on screen</text>
+<rect x="60" y="668" width="40" height="40" rx="5" fill="#a8976f"/>
+<text x="80.0" y="692.0" fill="#1a1a1a" font-size="11" text-anchor="middle">C3</text>
+<text x="114" y="693.0" fill="#e0e0e0" font-size="12">pitch row 0</text>
+<rect x="60" y="622" width="40" height="40" rx="5" fill="#a8976f"/>
+<text x="80.0" y="646.0" fill="#1a1a1a" font-size="11" text-anchor="middle">D3</text>
+<text x="114" y="647.0" fill="#e0e0e0" font-size="12">pitch row 1</text>
+<rect x="60" y="576" width="40" height="40" rx="5" fill="#a8976f"/>
+<text x="80.0" y="600.0" fill="#1a1a1a" font-size="11" text-anchor="middle">E3</text>
+<text x="114" y="601.0" fill="#e0e0e0" font-size="12">pitch row 2</text>
+<rect x="60" y="530" width="40" height="40" rx="5" fill="#a8976f"/>
+<text x="80.0" y="554.0" fill="#1a1a1a" font-size="11" text-anchor="middle">G3</text>
+<text x="114" y="555.0" fill="#e0e0e0" font-size="12">pitch row 3</text>
+<rect x="60" y="484" width="40" height="40" rx="5" fill="#a8976f"/>
+<text x="80.0" y="508.0" fill="#1a1a1a" font-size="11" text-anchor="middle">A3</text>
+<text x="114" y="509.0" fill="#e0e0e0" font-size="12">pitch row 4</text>
+<rect x="60" y="438" width="40" height="40" rx="5" fill="#a8976f"/>
+<text x="80.0" y="462.0" fill="#1a1a1a" font-size="11" text-anchor="middle">C4</text>
+<text x="114" y="463.0" fill="#e0e0e0" font-size="12">pitch row 5</text>
+<rect x="60" y="392" width="40" height="40" rx="5" fill="#a8976f"/>
+<text x="80.0" y="416.0" fill="#1a1a1a" font-size="11" text-anchor="middle">D4</text>
+<text x="114" y="417.0" fill="#e0e0e0" font-size="12">pitch row 6</text>
+<rect x="60" y="346" width="40" height="40" rx="5" fill="#7d7157"/>
+<text x="80.0" y="370.0" fill="#c8c8c8" font-size="11" text-anchor="middle">E4</text>
+<text x="114" y="371.0" fill="#e0e0e0" font-size="12">pitch row 7</text>
+<rect x="60" y="300" width="40" height="40" rx="5" fill="#7d7157"/>
+<text x="80.0" y="324.0" fill="#c8c8c8" font-size="11" text-anchor="middle">G4</text>
+<text x="114" y="325.0" fill="#e0e0e0" font-size="12">pitch row 8</text>
+<rect x="60" y="254" width="40" height="40" rx="5" fill="#7d7157"/>
+<text x="80.0" y="278.0" fill="#c8c8c8" font-size="11" text-anchor="middle">A4</text>
+<text x="114" y="279.0" fill="#e0e0e0" font-size="12">pitch row 9</text>
+<rect x="60" y="208" width="40" height="40" rx="5" fill="#7d7157"/>
+<text x="80.0" y="232.0" fill="#c8c8c8" font-size="11" text-anchor="middle">C5</text>
+<text x="114" y="233.0" fill="#e0e0e0" font-size="12">pitch row 10</text>
+<rect x="60" y="162" width="40" height="40" rx="5" fill="#7d7157"/>
+<text x="80.0" y="186.0" fill="#c8c8c8" font-size="11" text-anchor="middle">D5</text>
+<text x="114" y="187.0" fill="#e0e0e0" font-size="12">pitch row 11</text>
+<rect x="60" y="116" width="40" height="40" rx="5" fill="#7d7157"/>
+<text x="80.0" y="140.0" fill="#c8c8c8" font-size="11" text-anchor="middle">E5</text>
+<text x="114" y="141.0" fill="#e0e0e0" font-size="12">pitch row 12</text>
+<rect x="60" y="70" width="40" height="40" rx="5" fill="#7d7157"/>
+<text x="80.0" y="94.0" fill="#c8c8c8" font-size="11" text-anchor="middle">G5</text>
+<text x="114" y="95.0" fill="#e0e0e0" font-size="12">pitch row 13</text>
+<path d="M250 70 h12 v316 h-12" fill="none" stroke="#ffe2a0" stroke-width="2"/>
+<text x="276" y="224.0" fill="#f0f0f0" font-size="16" font-weight="bold">high half</text>
+<text x="276" y="244.0" fill="#e0e0e0" font-size="13">key 12 bright: rows 2–8 show these</text>
+<path d="M250 392 h12 v316 h-12" fill="none" stroke="#ffe2a0" stroke-width="2"/>
+<text x="276" y="546.0" fill="#f0f0f0" font-size="16" font-weight="bold">low half</text>
+<text x="276" y="566.0" fill="#e0e0e0" font-size="13">key 12 dim (start): rows 2–8 show these</text>
+<text x="60" y="738" fill="#e0e0e0" font-size="13">Both halves always play. Key 12 blinks when notes play in the half you can’t see.</text>
+</svg>
